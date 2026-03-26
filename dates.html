@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Time UI</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #111;
+    font-family: Arial, sans-serif;
+  }
+
+  .clock {
+    background: #000;
+    padding: 30px 60px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  }
+
+  .time {
+    color: #00ffcc;
+    font-size: 50px;
+    letter-spacing: 4px;
+  }
+</style>
+
+</head>
+<body>
+
+<div class="clock">
+  <div class="time"><span id="hour"></span>:<span id="minutes"></span>:<span id="seconds"></span></div>
+</div>
+
+<script>
+    let d = new Date(); 
+    let hour =  d.getHours();
+     let minutes = d.getMinutes();
+     let seconds = d.getSeconds();
+    document.getElementById("hour").innerHTML = hour;
+    document.getElementById("minutes").innerHTML = minutes;
+    document.getElementById("seconds").innerHTML = seconds;
+
+   
+</script>
+</body>
+</html>
+
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        const d = new Date();
+        document.writeln(d.getSeconds());
+    </script>
+</body>
+</html> -->

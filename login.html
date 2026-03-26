@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login UI</title>
+
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+  }
+
+  .login-container {
+    background: #fff;
+    padding: 30px;
+    width: 320px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+  }
+
+  .login-container h2 {
+    margin-bottom: 20px;
+    color: #333;
+  }
+
+  .input-group {
+    margin-bottom: 15px;
+    text-align: left;
+  }
+
+  .input-group label {
+    font-size: 14px;
+    color: #555;
+  }
+
+  .input-group input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.3s;
+  }
+
+  .input-group input:focus {
+    border-color: #4facfe;
+  }
+
+  .login-btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #4facfe;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .login-btn:hover {
+    background: #007bff;
+  }
+
+  .extra {
+    margin-top: 15px;
+    font-size: 13px;
+  }
+
+  .extra a {
+    color: #4facfe;
+    text-decoration: none;
+  }
+</style>
+
+</head>
+<body>
+
+<div class="login-container">
+  <h2>Login</h2>
+
+    <div id="response"></div>
+    <div class="input-group">
+      <label>Email</label>
+      <input  id = "email" type="email" placeholder="Enter your email" required>
+    </div>
+
+    <div class="input-group">
+      <label>Password</label>
+      <input id="password" type="password" placeholder="Enter your password" required>
+    </div>
+
+    <button class="login-btn" onclick="userLogin()">Login</button>
+  
+  <div class="extra">
+    <p>Don't have an account? <a href="#">Sign up</a></p>
+  </div>
+</div>
+<script>
+    let correctCredentials = 
+    {
+        "username":"bellogarfa@gmail.com",
+        "password":"bello12345"
+    };
+    function userLogin(){
+        let userEmail = document.getElementById("email").value;
+        let userPassword = document.getElementById("password").value;
+        
+        if(userEmail == correctCredentials.username && userPassword == correctCredentials.password){
+            window.location.href = "shop.html";
+                        // document.getElementById("response").innerHTML = `<span style='color:green'>Welcome Back</span>`;
+        }else{
+                        document.getElementById("response").innerHTML = `<span style='color:red'>Incorect login details</span>`;
+        }
+       
+    }
+
+
+</script>
+</body>
+</html>

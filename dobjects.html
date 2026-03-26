@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        const nigeriaStates = {
+  lagos: {
+    name: "Lagos",
+    capital: "Ikeja",
+    features: [
+      "Commercial hub of Nigeria",
+      "Largest population",
+      "Major seaports and airport",
+      "Tech and entertainment center"
+    ],
+    state_capital: function(){
+        return this.name + " "+this.capital;
+    }
+  },
+
+  abuja: {
+    name: "Abuja (FCT)",
+    capital: "Abuja",
+    features: [
+      "Capital of Nigeria",
+      "Seat of government",
+      "Well-planned city",
+      "Modern infrastructure"
+    ],
+     state_capital: function(){
+        return this.name + " "+this.capital
+    }
+  },
+
+  kano: {
+    name: "Kano",
+    capital: "Kano",
+    features: [
+      "Major northern commercial center",
+      "Famous for trade and textiles",
+      "Historic city",
+      "Large population"
+    ],
+     state_capital: function(){
+        return this.name + " "+this.capital
+    }
+  },
+
+  rivers: {
+    name: "Rivers",
+    capital: "Port Harcourt",
+    features: [
+      "Oil and gas hub",
+      "Industrial center",
+      "Seaport activities",
+      "Economic importance"
+    ],
+     state_capital: function(){
+        return this.name + " "+this.capital
+    }
+  },
+
+  oyo: {
+    name: "Oyo",
+    capital: "Ibadan",
+    features: [
+      "Historic Yoruba city",
+      "Agriculture",
+      "Education hub",
+      "Cultural heritage"
+    ],
+     state_capital: function(){
+        return this.name + " - "+this.capital
+    }
+  }
+};
+
+document.writeln(nigeriaStates.lagos.capital)
+document.writeln(nigeriaStates.oyo.capital)
+document.writeln(nigeriaStates.oyo.state_capital())
+    </script>
+</body>
+</html>
